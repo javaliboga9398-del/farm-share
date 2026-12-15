@@ -1,0 +1,35 @@
+name: Feature
+description: Propose a Farm Share feature
+title: "[FEATURE] "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Which farmer/stakeholder problem does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+    validations:
+      required: true
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Primary owner
+      options:
+        - Javali — Frontend
+        - Ravi — Backend/Database
+        - Naresh — AI Integration
+        - Shared
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+    validations:
+      required: true
